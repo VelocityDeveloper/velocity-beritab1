@@ -98,7 +98,7 @@ $container  = velocitychild_get_option('justg_container_type', 'container');
                     vel_post_nav();
                     vdpost_related();
 
-                    echo '<div class="mt-3 text-center">' . vdbanner('banner_single2') . '</div>';
+                    echo '<div class="mt-3 mb-4 mb-md-0 text-center">' . vdbanner('banner_single2') . '</div>';
                     // If comments are open or we have at least one comment, load up the comment template.
                     if (comments_open() || get_comments_number()) {
 
